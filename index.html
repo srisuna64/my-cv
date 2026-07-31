@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Geneator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="container">
+        <h1>CV Generator</h1>
+
+        <form id="cvForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" placeholder="Enter your phone number">
+
+            <label for="address">Address</label>
+            <input type="text" id="address" placeholder="Enter your address">
+
+            <label for="summary">Professional Summary</label>
+            <textarea id="summary" placeholder="Enter your professional summary"></textarea>
+    
+            <label for="education">Education</label>
+            <textarea id="education" placeholder="Enter your education"></textarea>
+
+            <label for="experience">Work Experience</label>
+            <textarea id="experience" placeholder="Enter your work experience"></textarea>
+
+            <label for="skills">Skills</label>
+            <textarea id="skills" placeholder="Enter your skills"></textarea>
+
+            <label for="references">References</label>
+            <textarea id="references" placeholder="Enter your references"></textarea>
+
+            <label for="image">Profile Picture</label>
+             <input type="file" id="image" accept="image/*">
+            <button type="button" onclick="generateCV()">Generate CV</button>
+
+             <button type="button" onclick="printCV()">Print CV</button>
+             <button type="button" onclick="downloadPDF()">Download PDF</button>
+             
+             <button type="button" onclick="clearData()">Clear Saved Data</button>
+            </form>
+           <hr>
+          <div id="cvOutput"></div>
+    </div>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+            <script src="script.js"></script>
+</body>
+</html>
