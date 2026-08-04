@@ -1,56 +1,235 @@
-<!DOCTYPE html>
+<!DOCTYPE html> 
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV Geneator</title>
+    <title>Bright Risuna Hasani | Interactive Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-     <div class="container">
-        <h1>CV Generator</h1>
 
-        <form id="cvForm">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" placeholder="Enter your full name">
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">BRH</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#references">References</a></li>
+                    <li>
+                        <a href="My_CV.pdf" download class="download-btn">
+                            Download My CV
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" placeholder="Enter your email">
+    <!-- Hero / Profile Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-layout">
+                <div class="hero-text">
+                    <h1>BRIGHT RISUNA HASANI</h1>
+                    <div class="title">Computer Systems Engineering Graduate | IT Administrator | Web Developer</div>
+                   
+                    <!-- Contact Badges -->
+                    <div class="contact-badges">
+                        <a href="mailto:srisuna64@gmail.com" class="badge">📧 srisuna64@gmail.com</a>
+                        <span class="badge">📞 082 635 0600</span>
+                        <a href="https://www.linkedin.com/" target="_blank" class="badge">🔗 LinkedIn</a>
+                        <a href="https://github.com/" target="_blank" class="badge">💻 GitHub</a>
+                    </div>
+                </div>
 
-            <label for="phone">Phone Number</label>
-            <input type="text" id="phone" placeholder="Enter your phone number">
+                <!-- Professional Photograph Placement -->
+                <div class="hero-image">
+                    <img src="Profile.jpg" alt="Bright Risuna Hasani" class="profile-photo">
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <label for="address">Address</label>
-            <input type="text" id="address" placeholder="Enter your address">
+    <!-- Professional Summary -->
+    <section id="about" class="sec-padding">
+        <div class="container">
+            <h2 class="sec-title">About Me</h2>
+            <p class="summary-text">
+                Motivated and detail-oriented IT professional currently completing a Diploma in Computer Systems Engineering at Tshwane University of Technology and Work Integrated Learning (WIL). Experienced as an IT Administrator Intern with practical knowledge of technical support, hardware and software maintenance, network troubleshooting, and system administration. Certified in Artificial Intelligence through Netcampus Group. Passionate about technology, problem-solving, and delivering reliable IT solutions while continuously developing my technical and professional skills.
+            </p>
+        </div>
+    </section>
 
-            <label for="summary">Professional Summary</label>
-            <textarea id="summary" placeholder="Enter your professional summary"></textarea>
-    
-            <label for="education">Education</label>
-            <textarea id="education" placeholder="Enter your education"></textarea>
+    <!-- Technical Skills -->
+    <section id="skills" class="sec-padding">
+        <div class="container">
+            <h2 class="sec-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item">HTML5</div>
+                <div class="skill-item">CSS3</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">C++</div>
+                <div class="skill-item">SQL</div>
+                <div class="skill-item">Database Management</div>
+                <div class="skill-item">IT Support</div>
+                <div class="skill-item">Computer Hardware</div>
+                <div class="skill-item">Windows OS</div>
+                <div class="skill-item">Network Administration</div>
+                <div class="skill-item">Microsoft Office</div>
+                <div class="skill-item">Artificial Intelligence</div>
+                <div class="skill-item">Problem Solving</div>
+                <div class="skill-item">Communication</div>
+                <div class="skill-item">Teamwork</div>
+            </div>
+        </div>
+    </section>
 
-            <label for="experience">Work Experience</label>
-            <textarea id="experience" placeholder="Enter your work experience"></textarea>
+    <!-- Education -->
+    <section id="education" class="sec-padding">
+        <div class="container">
+            <h2 class="sec-title">Education & Certifications</h2>
+            
+            <div class="timeline-card">
+                <div class="timeline-header">
+                    <h3>Diploma in Computer Systems Engineering</h3>
+                    <span class="timeline-date">Completed Academic Modules</span>
+                </div>
+                <div class="timeline-subtitle">Tshwane University of Technology</div>
+                <p class="meta-desc">
+                    <strong>Status:</strong> Currently completing Work Integrated Learning (WIL)<br><br>
+                    <strong>Relevant Coursework:</strong> Programming (C++), Database Systems, Computer Networks, Operating Systems, Software Development, Artificial Intelligence, Systems Analysis and Design
+                </p>
+            </div>
 
-            <label for="skills">Skills</label>
-            <textarea id="skills" placeholder="Enter your skills"></textarea>
+            <div class="timeline-card" style="margin-top: 20px;">
+                <div class="timeline-header">
+                    <h3>Artificial Intelligence Certificate</h3>
+                    <span class="timeline-date">2025</span>
+                </div>
+                <div class="timeline-subtitle">Netcampus Group</div>
+            </div>
 
-            <label for="references">References</label>
-            <textarea id="references" placeholder="Enter your references"></textarea>
+            <div class="timeline-card" style="margin-top: 20px;">
+                <div class="timeline-header">
+                    <h3>National Senior Certificate (Matric)</h3>
+                    <span class="timeline-date">2018</span>
+                </div>
+                <div class="timeline-subtitle">Jim Chavani High School</div>
+            </div>
+        </div>
+    </section>
 
-            <label for="image">Profile Picture</label>
-             <input type="file" id="image" accept="image/*">
-            <button type="button" onclick="generateCV()">Generate CV</button>
+    <!-- Projects -->
+    <section id="projects" class="sec-padding">
+        <div class="container">
+            <h2 class="sec-title">Featured Projects</h2>
+            <div class="projects-grid">
+               
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div>
+                        <h3>CV Generator</h3>
+                        <p>Developed a dynamic web tool designed to generate structured resume documents automatically based on customizable user input fields.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-pill">HTML5 / CSS3</span>
+                        <span class="tech-pill">JavaScript</span>
+                    </div>
+                </div>
 
-             <button type="button" onclick="printCV()">Print CV</button>
-             <button type="button" onclick="downloadPDF()">Download PDF</button>
-             
-             <button type="button" onclick="clearData()">Clear Saved Data</button>
-            </form>
-           <hr>
-          <div id="cvOutput"></div>
-    </div>
-            <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
-            <script src="script.js"></script>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>Designed and deployed a responsive personal portfolio website showcasing academic background, technical skill sets, and projects.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-pill">HTML5</span>
+                        <span class="tech-pill">CSS3</span>
+                        <span class="tech-pill">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div>
+                        <h3>Student Registration System</h3>
+                        <p>Built a registration system interface and backend database module to efficiently collect, validate, and store student records.</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-pill">C++</span>
+                        <span class="tech-pill">SQL</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="experience" class="sec-padding">
+        <div class="container">
+            <h2 class="sec-title">Work Experience</h2>
+            <div class="timeline-card">
+                <div class="timeline-header">
+                    <h3>IT Administrator Intern</h3>
+                    <span class="timeline-date">2025 – Present</span>
+                </div>
+                <div class="timeline-subtitle">Ezekiel Machebele Social & Health Care Service</div>
+                <p class="meta-desc">
+                    • Provided IT technical support.<br>
+                    • Installed and configured hardware and software.<br>
+                    • Maintained Windows operating systems.<br>
+                    • Troubleshot network issues.<br>
+                    • Performed hardware maintenance.<br>
+                    • Assisted users with technical problems.<br>
+                    • Managed backups and system administration.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- References -->
+    <section id="references" class="sec-padding">
+        <div class="container">
+            <h2 class="sec-title">References</h2>
+            <div class="references-grid">
+                <div class="ref-card">
+                    <h4>Professor Pius Owolawi</h4>
+                    <p class="ref-title">Head of Department<br>Tshwane University of Technology</p>
+                    <p class="ref-phone">📞 012 382 9671</p>
+                </div>
+                <div class="ref-card">
+                    <h4>Mr. S.T. Leholo</h4>
+                    <p class="ref-title">Lecturer<br>Tshwane University of Technology</p>
+                    <p class="ref-phone">📞 012 382 9643</p>
+                </div>
+                <div class="ref-card">
+                    <h4>Mr. E. Machebele</h4>
+                    <p class="ref-title">Mentor<br>Ezekiel Machebele Social & Health Care Service</p>
+                    <p class="ref-phone">📞 073 330 7240</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h2>Let's Connect</h2>  
+            <p>Ready to contribute my IT support, software development, and problem-solving skills to your team.</p>
+            <div class="contact-badges footer-badges">
+                <a href="mailto:srisuna64@gmail.com" class="badge">Email Me Directly</a>
+            </div>
+            <p class="copy">&copy; 2026 Bright Risuna Hasani. All rights reserved.</p>
+        </div>
+    </footer>
+
 </body>
 </html>
